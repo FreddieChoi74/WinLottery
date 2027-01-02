@@ -1,7 +1,7 @@
 {
-  "lastUpdated": "2026-12-26 17:38:25",
-  "latestDrawNo": 1256,
-  "totalCount": 1256,
+  "lastUpdated": "2027-01-02 18:43:15",
+  "latestDrawNo": 1257,
+  "totalCount": 1257,
   "draws": [
     {
       "drwNo": 1,
@@ -20098,6 +20098,22 @@
       "firstWinamnt": 2011547200,
       "firstPrzwnerCo": 15,
       "totSellamnt": 123779558000
+    },
+    {
+      "drwNo": 1257,
+      "date": "2027-01-02",
+      "numbers": [
+        3,
+        6,
+        15,
+        25,
+        35,
+        42
+      ],
+      "bonus": 21,
+      "firstWinamnt": 3171148650,
+      "firstPrzwnerCo": 10,
+      "totSellamnt": 133558274000
     }
   ]
 }
